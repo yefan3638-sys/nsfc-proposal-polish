@@ -1,0 +1,7 @@
+interface:
+  display_name: "国自然本子打磨"
+  short_description: "按国自然评审逻辑诊断并打磨基金申请书"
+  default_prompt: "使用 $nsfc-proposal-polish 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
